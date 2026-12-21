@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="noindex,nofollow" name="robots"/>
+  <title>
+   Owner dashboard | Mamtimande
+  </title>
+  <link href="styles.css" rel="stylesheet"/>
+  <script defer="" src="admin.js">
+  </script>
+ </head>
+ <body>
+  <header class="site-header">
+   <a class="brand" href="index.html">
+    Mamtimande
+    <small>
+     Blooms &amp; Gifts
+    </small>
+   </a>
+   <a class="button outline" href="index.html">
+    View website ↗
+   </a>
+  </header>
+  <main class="section admin-main">
+   <span class="kicker">
+    OWNER WORKSPACE
+   </span>
+   <h1>
+    Manage your collection.
+   </h1>
+   <p>
+    Add new gifts, update prices and publish items directly to your website.
+   </p>
+   <p id="status" role="status">
+   </p>
+   <div class="admin-layout">
+    <section>
+     <h2>
+      Products
+     </h2>
+     <label for="filter">
+      Filter by category
+     </label>
+     <select id="filter">
+      <option value="">
+       All categories
+      </option>
+      <option value="flowers">
+       Flowers
+      </option>
+      <option value="chocolate">
+       Chocolate
+      </option>
+      <option value="hampers">
+       Hampers
+      </option>
+      <option value="perfumes">
+       Perfumes
+      </option>
+     </select>
+     <div id="items">
+     </div>
+    </section>
+    <section class="admin-editor">
+     <h2 id="editor-title">
+      Add a product
+     </h2>
+     <form id="editor">
+      <input name="id" type="hidden"/>
+      <label>
+       Product name
+       <input maxlength="120" name="name" required=""/>
+      </label>
+      <label>
+       Category
+       <select name="category">
+        <option value="flowers">
+         Flower bouquets
+        </option>
+        <option value="chocolate">
+         Chocolate bouquets
+        </option>
+        <option value="hampers">
+         Gift hampers
+        </option>
+        <option value="perfumes">
+         Perfumes
+        </option>
+       </select>
+      </label>
+      <label>
+       Price in rand (optional)
+       <input
+         max="1000000"
+         min="0"
+         name="price"
+         placeholder="Price on enquiry"
+         step="0.01"
+         type="number"
+       />
+      </label>
+      <label>
+       Description
+       <textarea maxlength="1500" name="description" rows="4"></textarea>
+      </label>
+      <label>
+       Product photograph (max 6 MB)
+       <input accept="image/jpeg,image/png,image/webp" name="photo" type="file"/>
+      </label>
+      <img alt="Product preview" hidden="" id="preview"/>
+      <label>
+       <input checked="" name="published" type="checkbox"/>
+       Published on website
+      </label>
+      <button class="button primary" type="submit">
+       Save product
+      </button>
+      <button class="button outline" id="new" type="button">
+       Start new product
+      </button>
+     </form>
+    </section>
+   </div>
+  </main>
+ </body>
+</html>

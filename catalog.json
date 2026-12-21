@@ -1,0 +1,128 @@
+[
+    {
+        "id": "1",
+        "category": "flowers",
+        "name": "Red Ribbon Bouquet",
+        "description": "Red ribbon flowers, beautifully wrapped.",
+        "image": "assets/images/bouquet-red.webp",
+        "price": null,
+        "published": true
+    },
+    {
+        "id": "2",
+        "category": "flowers",
+        "name": "Red Floral Gift Bouquet",
+        "description": "Red floral arrangement for special occasions.",
+        "image": "assets/images/bouquet-outdoor.webp",
+        "price": null,
+        "published": true
+    },
+    {
+        "id": "3",
+        "category": "chocolate",
+        "name": "Cadbury Dairy Milk Bouquet",
+        "description": "Purple wrapping and assorted Dairy Milk chocolates.",
+        "image": "assets/images/cadbury.webp",
+        "price": null,
+        "published": true
+    },
+    {
+        "id": "4",
+        "category": "chocolate",
+        "name": "Pink Roses & Ferrero Bouquet",
+        "description": "Pink roses with gold-wrapped chocolates.",
+        "image": "assets/images/ferrero.webp",
+        "price": null,
+        "published": true
+    },
+    {
+        "id": "5",
+        "category": "chocolate",
+        "name": "KitKat & Red Roses Bouquet",
+        "description": "Red roses and KitKat chocolates in cream wrapping.",
+        "image": "assets/images/kitkat.webp",
+        "price": null,
+        "published": true
+    },
+    {
+        "id": "6",
+        "category": "chocolate",
+        "name": "Luxury Mixed Chocolate Bouquet",
+        "description": "Assorted chocolate bars in black wrapping.",
+        "image": "assets/images/mixed.webp",
+        "price": null,
+        "published": true
+    },
+    {
+        "id": "7",
+        "category": "chocolate",
+        "name": "Classic Assorted Chocolate Bouquet",
+        "description": "Mixed chocolate bars in vintage-style wrapping.",
+        "image": "assets/images/assorted.webp",
+        "price": null,
+        "published": true
+    },
+    {
+        "id": "8",
+        "category": "hampers",
+        "name": "Classic Hamper",
+        "description": "2 different snacks, chocolate, Maynards and juice.",
+        "image": "assets/images/hamper180.webp",
+        "price": 180,
+        "published": true
+    },
+    {
+        "id": "9",
+        "category": "hampers",
+        "name": "Deluxe Hamper",
+        "description": "2 different snacks, chocolate, sweets, juice and cookies.",
+        "image": "assets/images/hamper250.webp",
+        "price": 250,
+        "published": true
+    },
+    {
+        "id": "10",
+        "category": "hampers",
+        "name": "Premium Hamper",
+        "description": "3 varieties of snacks, 2 chocolates, sweets, cookies and 2 juices.",
+        "image": "assets/images/hamper280.webp",
+        "price": 280,
+        "published": true
+    },
+    {
+        "id": "11",
+        "category": "hampers",
+        "name": "Custom Gift Hamper",
+        "description": "Gift hamper inspiration; contents on enquiry.",
+        "image": "assets/images/hamper.webp",
+        "price": null,
+        "published": true
+    },
+    {
+        "id": "12",
+        "category": "perfumes",
+        "name": "Perfume Collection",
+        "description": "Clear perfume bottles; fragrance and size on enquiry.",
+        "image": "assets/images/perfume-collection.webp",
+        "price": null,
+        "published": true
+    },
+    {
+        "id": "13",
+        "category": "perfumes",
+        "name": "Assorted Perfumes",
+        "description": "A selection of fragrance bottles.",
+        "image": "assets/images/perfume-selection.webp",
+        "price": null,
+        "published": true
+    },
+    {
+        "id": "14",
+        "category": "perfumes",
+        "name": "Amber Oud Perfume",
+        "description": "Amber-colored perfume bottle with packaging; exact fragrance to confirm.",
+        "image": "assets/images/perfume-amber.webp",
+        "price": null,
+        "published": true
+    }
+]
